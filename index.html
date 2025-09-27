@@ -1,0 +1,629 @@
+<!DOCTYPE html>
+
+<html
+  lang="en"
+  xmlns="http://www.w3.org/1999/xhtml"
+  xmlns:v="urn:schemas-microsoft-com:vml"
+  xmlns:o="urn:schemas-microsoft-com:office:office"
+>
+  <head>
+    <meta charset="utf-8" />
+
+    <meta name="viewport" content="width=device-width" />
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+    <meta name="x-apple-disable-message-reformatting" />
+
+    <meta
+      name="format-detection"
+      content="telephone=no,address=no,email=no,date=no,url=no"
+    />
+
+    <meta name="color-scheme" content="light dark" />
+
+    <meta name="supported-color-schemes" content="light dark" />
+
+    <title>Basic Email Template</title>
+
+    <!--[if gte mso 9]>
+      <xml>
+        <o:OfficeDocumentSettings>
+          <o:PixelsPerInch>96</o:PixelsPerInch>
+        </o:OfficeDocumentSettings>
+      </xml>
+    <![endif]-->
+
+    <!-- Force safe font in Outlook -->
+
+    <!--[if mso]>
+      <style>
+        * {
+          font-family: Arial, sans-serif !important;
+        }
+      </style>
+    <![endif]-->
+
+    <style>
+      :root {
+        color-scheme: light dark;
+        supported-color-schemes: light dark;
+      }
+
+      html,
+      body {
+        margin: 0 auto !important;
+        padding: 0 !important;
+        height: 100% !important;
+        width: 100% !important;
+      }
+
+      * {
+        -ms-text-size-adjust: 100%;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      div[style*="margin: 16px 0"] {
+        margin: 0 !important;
+      }
+
+      #MessageViewBody,
+      #MessageWebViewDiv {
+        width: 100% !important;
+      }
+
+      table,
+      td {
+        mso-table-lspace: 0pt !important;
+        mso-table-rspace: 0pt !important;
+      }
+
+      table {
+        border-spacing: 0 !important;
+        border-collapse: collapse !important;
+        table-layout: fixed !important;
+        margin: 0 auto !important;
+      }
+
+      img {
+        -ms-interpolation-mode: bicubic;
+      }
+
+      a {
+        text-decoration: none;
+      }
+
+      a[x-apple-data-detectors],
+      .unstyle-auto-detected-links a,
+      .aBn {
+        border-bottom: 0 !important;
+        cursor: default !important;
+        color: inherit !important;
+        text-decoration: none !important;
+
+        font-size: inherit !important;
+        font-family: inherit !important;
+        font-weight: inherit !important;
+        line-height: inherit !important;
+      }
+
+      .im {
+        color: inherit !important;
+      }
+
+      .a6S {
+        display: none !important;
+        opacity: 0.01 !important;
+      }
+
+      img.g-img + div {
+        display: none !important;
+      }
+
+      /* Gmail iOS right-gutter fixes */
+
+      @media only screen and (min-device-width: 320px) and (max-device-width: 374px) {
+        u ~ div .email-container {
+          min-width: 320px !important;
+        }
+      }
+
+      @media only screen and (min-device-width: 375px) and (max-device-width: 413px) {
+        u ~ div .email-container {
+          min-width: 375px !important;
+        }
+      }
+
+      @media only screen and (min-device-width: 414px) {
+        u ~ div .email-container {
+          min-width: 414px !important;
+        }
+      }
+
+      /* Hover */
+
+      .button-td,
+      .button-a {
+        transition: all 100ms ease-in;
+      }
+
+      .button-td-primary:hover,
+      .button-a-primary:hover {
+        background: #555555 !important;
+        border-color: #555555 !important;
+      }
+      /* Media Queries/dark mode */
+      @media (prefers-color-scheme: dark) {
+        body{ background:#1a1a1a !important;}
+        .email-bg{ background: #1a1a1a !important;}
+        .darkmode-bg{ background: #2a2a2a !important;}
+        h1,h2,h3,p,li,.darkmode-text,.email-container a:not([class]){color:#f5f5f5 !important;}
+        .footer{color:#cccccc !important;}
+        .footer a{color:#60a5fa !important;}
+        .header-light-bg{background:#333333 !important;}
+        td.button-td-primary,td.button-td-primary a{background:#ffffff !important; border-color:#ffffff !important; color: #222222 !important;}
+        td.button-td-primary:hover,td.button-td-primary a:hover{background:#cccccc !important; border-color:#cccccc !important;}
+      }
+    </style>
+  </head>
+
+  <body width="100%" style="padding: 0 !important; background-color: #f4f4f4f4" class="email-bg">
+    <center
+      role="article"
+      aria-roledescription="email"
+      lang="en"
+      style="width: 100%; background-color: #f4f4f4f4"
+      class="email-bg"
+    >
+      <!-- Hidden Preheader -->
+      <div
+        style="max-height: 0; overflow: hidden; mso-hide: all"
+        aria-hidden="true"
+      >
+        Thank you for subcribing to our newsletter! We're excited to have you on
+        board.
+      </div>
+      <!-- Preview Text Spacing Hack -->
+      <div
+        style="
+          display: none;
+          font-size: 1px;
+          line-height: 1px;
+          max-height: 0px;
+          max-width: 0px;
+          opacity: 0;
+          overflow: hidden;
+          mso-hide: all;
+          font-family: san-serif;
+        "
+      >
+        &zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;
+      </div>
+      <!-- container -->
+      <div style="max-width: 600px; margin: 0 auto" class="email-container">
+        <!--[if mso]>
+          <table role="presentation" cellspacing="0"cellpadding="0" border="0" width="600" align="center"><tr><td>
+          <[endif]-->
+        <!-- Header -->
+        <table
+          role="presentation"
+          cellspacing="0"
+          cellpadding="0"
+          border="0"
+          width="100%"
+          style="background-color: #ffffff"
+          class="header-light-bg"
+        >
+          <tr>
+            <td style="padding: 20px; text-align: center">
+              <img
+                src="assets/roku-logo-header.png"
+                width="90"
+                height="50"
+                alt="Roku Logo"
+                style="
+                  height: auto;
+                  background: #ffffff;
+                  font-family: sans-serif;
+                  font-size: 15px;
+                  line-height: 15px;
+                  color: #f1e8e8;
+                "
+              />
+            </td>
+          </tr>
+        </table>
+        <!-- end header -->
+        <!-- Hero-->
+        <table
+          role="presentation"
+          cellspacing="0"
+          cellpadding="0"
+          border="0"
+          width="100%"
+        >
+          <tr>
+            <td style="background-color: #ffffff" class="darkmode-bg">
+              <img
+                src="assets/unlocked-ani.gif"
+                width="600"
+                height=""
+                alt="Hero Image"
+                class="g-img"
+                style="
+                  width: 100%;
+                  max-width: 600px;
+                  height: auto;
+                  display: block;
+                  background: #4f01a3;
+                  font-family: sans-serif;
+                  font-size: 15px;
+                  line-height: 15px;
+                  color: #555555;
+                  margin: auto;
+                "
+              />
+            </td>
+          </tr>
+        </table>
+        <!-- end hero -->
+        <!-- Button -->
+              <table
+                align="center"
+                role="presentation"
+                cellspacing="0"
+                cellpadding="0"
+                border="0"
+                style="margin: auto;">
+                <tr>
+                  <td
+                    class="button-td button-td-primary"
+                    style="border-radius: 4px; background: #2563eb"
+                  >
+                    <a
+                      class="button-a button-a-primary"
+                      href="#"
+                      style="
+                        background-color: #ffffff;
+                        border: 1px solid #ffffff;
+                        font-family: sans-serif;
+                        font-size: 15px;
+                        line-height: 15px;
+                        text-decoration: none;
+                        padding: 13px 17px;
+                        color: #853dff;
+                        display: block;
+                        border-radius: 4px;
+                      "
+                    >
+                      Explore More
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </table>
+        <!-- end button -->
+        <!-- Main Content -->
+        <table
+          role="presentation"
+          cellspacing="0"
+          cellpadding="0"
+          border="0"
+          width="100%"
+          style="background-color: #20004c"
+          class="darkmode-bg">
+          <tr>
+            <td style="padding: 40px 30px">
+              <h1
+                style="
+                  margin: 0 0 20px 0;
+                  font-family: Arial, sans-serif;
+                  font-size: 28px;
+                  line-height: 32px;
+                  color: #ffffff;
+                  font-weight: bold;
+                  text-align: center;
+                "
+                class="darkmode-text"
+              >
+                Free recommendations for you
+              </h1>
+              <!-- Two Columns -->
+              <table
+                role="presentation"
+                cellspacing="0"
+                cellpadding="0"
+                border="0"
+                width="100%"
+                style="padding: 30px 0"
+              >
+                <tr>
+                  <td valign="top" width="50%" style="padding-right: 15px">
+                    <img
+                      src="assets/img-1.jpg"
+                      width="270"
+                      height=""
+                      alt="Feature 1"
+                      style="
+                        width: 100%;
+                        max-width: 270px;
+                        height: auto;
+                        margin-bottom: 15px;
+                        background: #dddddd;
+                      "
+                    />
+                    <h3
+                      style="
+                        margin: 0 0 10px 0;
+                        font-family: Arial, sans-serif;
+                        font-size: 18px;
+                        color: #ffffff;
+                        text-align: center;
+                      "
+                      class=""
+                    >
+                      + Add to Save List
+                    </h3>
+                  </td>
+                  <td valign="top" width="50%" style="padding-left: 15px">
+                    <img
+                      src="assets/img-2.jpg"
+                      width="270"
+                      height=""
+                      alt="Feature 2"
+                      style="
+                        width: 100%;
+                        max-width: 270px;
+                        height: auto;
+                        margin-bottom: 15px;
+                        background: #dddddd;
+                      "
+                    />
+                    <h3
+                      style="
+                        margin: 0 0 10px 0;
+                        font-family: Arial, sans-serif;
+                        font-size: 18px;
+                        color: #ffffff;
+                        text-align: center;
+                      "
+                      class=""
+                    >
+                      + Add to Save List
+                    </h3>
+                  </td>
+                </tr>
+              </table>
+              <!-- end two columns -->
+              <!-- Two Columns -->
+              <table
+                role="presentation"
+                cellspacing="0"
+                cellpadding="0"
+                border="0"
+                width="100%"
+                style="padding: 30px 0"
+              >
+                <tr>
+                  <td valign="top" width="50%" style="padding-right: 15px">
+                    <img
+                      src="assets/img-3.jpg"
+                      width="270"
+                      height=""
+                      alt="Feature 1"
+                      style="
+                        width: 100%;
+                        max-width: 270px;
+                        height: auto;
+                        margin-bottom: 15px;
+                        background: #dddddd;
+                      "
+                    />
+                    <h3
+                      style="
+                        margin: 0 0 10px 0;
+                        font-family: Arial, sans-serif;
+                        font-size: 18px;
+                        color: #ffffff;
+                        text-align: center;
+                      "
+                      class=""
+                    >
+                      + Add to Save List
+                    </h3>
+                  </td>
+                  <td valign="top" width="50%" style="padding-left: 15px">
+                    <img
+                      src="assets/img-4.jpg"
+                      width="270"
+                      height=""
+                      alt="Feature 2"
+                      style="
+                        width: 100%;
+                        max-width: 270px;
+                        height: auto;
+                        margin-bottom: 15px;
+                        background: #dddddd;
+                      "
+                    />
+                    <h3
+                      style="
+                        margin: 0 0 10px 0;
+                        font-family: Arial, sans-serif;
+                        font-size: 18px;
+                        color: #ffffff;
+                        text-align: center;
+                      "
+                      class=""
+                    >
+                      + Add to Save List
+                    </h3>
+                  </td>
+                </tr>
+              </table>
+              <!-- end two columns -->
+                <!-- Two Columns -->
+              <table
+                role="presentation"
+                cellspacing="0"
+                cellpadding="0"
+                border="0"
+                width="100%"
+                style="padding: 30px 0"
+              >
+                <tr>
+                  <td valign="top" width="50%" style="padding-right: 15px">
+                    <img
+                      src="assets/img-5.jpg"
+                      width="270"
+                      height=""
+                      alt="Feature 1"
+                      style="
+                        width: 100%;
+                        max-width: 270px;
+                        height: auto;
+                        margin-bottom: 15px;
+                        background: #dddddd;
+                      "
+                    />
+                    <h3
+                      style="
+                        margin: 0 0 10px 0;
+                        font-family: Arial, sans-serif;
+                        font-size: 18px;
+                        color: #ffffff;
+                        text-align: center;
+                      "
+                      class=""
+                    >
+                      + Add to Save List
+                    </h3>
+                  </td>
+                  <td valign="top" width="50%" style="padding-left: 15px">
+                    <img
+                      src="assets/img-6.jpg"
+                      width="270"
+                      height=""
+                      alt="Feature 2"
+                      style="
+                        width: 100%;
+                        max-width: 270px;
+                        height: auto;
+                        margin-bottom: 15px;
+                        background: #dddddd;
+                      "
+                    />
+                    <h3
+                      style="
+                        margin: 0 0 10px 0;
+                        font-family: Arial, sans-serif;
+                        font-size: 18px;
+                        color: #ffffff;
+                        text-align: center;
+                      "
+                      class=""
+                    >
+                      + Add to Save List
+                    </h3>
+                  </td>
+                </tr>
+              </table>
+              <!-- end two columns -->
+              <!-- Button -->
+              <table
+                align="center"
+                role="presentation"
+                cellspacing="0"
+                cellpadding="0"
+                border="0"
+                style="margin: auto">
+                <tr>
+                  <td
+                    class="button-td button-td-primary"
+                    style="border-radius: 4px; background: #2563eb"
+                  >
+                    <a
+                      class="button-a button-a-primary"
+                      href="#"
+                      style="
+                        background-color: #ffffff;
+                        border: 1px solid #ffffff;
+                        font-family: sans-serif;
+                        font-size: 15px;
+                        line-height: 15px;
+                        text-decoration: none;
+                        padding: 13px 17px;
+                        color: #853dff;
+                        display: block;
+                        border-radius: 4px;
+                      "
+                    >
+                      Explore More
+                    </a>
+                  </td>
+                </tr>
+              </table>
+            </table>
+              <!-- end button -->
+              <!-- Footer -->
+              <table
+                role="presentation"
+                cellspacing="0"
+                cellpadding="0"
+                border="0"
+                width="100%"
+                style="background-color: #ffffff"
+                class="footer">
+                <tr>
+                  <td style="padding: 30px; text-align: center">
+                    <p
+                      style="
+                        margin: 0 0 10px 0;
+                        font-family: Arial, sans-serif;
+                        font-size: 12px;
+                        line-height: 18px;
+                        color: #cccccc;
+                      "
+                    >
+                     © 2025 Roku Inc. All rights reserved. ROKU, the ROKU logo, the purple fabric tag, the purple d-pad, ROKU TV, and "HAPPY STREAMING" are trademarks or registered trademarks of Roku, Inc. All other trademarks are the property of their respective owners.
+                    </p>
+                    <p
+                      style="
+                        margin: 0 0 10px 0;
+                        font-family: Arial, sans-serif;
+                        font-size: 12px;
+                        line-height: 18px;
+                        color: #cccccc;
+                      "
+                    >
+                    This email was sent to missye9610‍@‍gmail‍.‍com by Roku, Inc., 1173 Coleman Ave. San Jose CA 95110.
+                    </p>
+                    <a
+                        href="#"
+                        style="color: #cccccc; text-decoration: underline">Unsubscribe</a>
+                    <p
+                      style="
+                        margin: 0;
+                        font-family: Arial, sans-serif;
+                        font-size: 10px;
+                        line-height: 18px;
+                      "
+                    >
+                     Premium Subscriptions on The Roku Channel are monthly subscription purchases with a free trial for select services. Valid payment method required. CANCEL BEFORE TRIAL END TO AVOID FEES. When trial ends, your subscription will automatically renew at the subscription rate until canceled. Subscriptions are non-refundable. Cancel via your Roku.com ‘My Account’ page. New subscribers in the US only. You can only view entertainment from your Premium Subscriptions on Roku devices, at TheRokuChannel.com, and on the Roku mobile app. Terms and Conditions apply. http://go.roku.com/therokuchanneltc. A temporary authorization hold for the subscription trial may appear on your payment method. Terms subject to change and may be modified or canceled at any time without notice. Void where prohibited.
+                    </p>
+                  </td>
+                </tr>
+              </table>
+              <!-- End of Footer -->
+              <!--[if mso]>
+              </td>
+              </tr>
+              </table>
+              <![endif]-->
+            </td>
+          </tr>
+        </table>
+      </div>
+    </center>
+  </body>
+</html>
